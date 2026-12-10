@@ -1,0 +1,27 @@
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Authentication material and local GUI state
+cookie.txt
+gui-state.json
+
+# Downloaded media, partial files, and generated reports
+coursera-downloads/
+downloads/
+*.part
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.report.json
+*.log
+
+!ScreenRecording.mov
